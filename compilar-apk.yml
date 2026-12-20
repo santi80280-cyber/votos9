@@ -28,3 +28,4 @@ jobs:
         run: |
           cp app/build/outputs/apk/debug/app-debug.apk SenalesVOTOS-V9.apk
           gh release create "v9-${GITHUB_RUN_NUMBER}" SenalesVOTOS-V9.apk --title "V9 build ${GITHUB_RUN_NUMBER}" --prerelease
+          
