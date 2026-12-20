@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tap_desc">Permite que Señales VOTOS toque los botones Arriba y Abajo de Olymp Trade cuando emite un dictamen. Solo actúa con el modo automático encendido.</string>
+</resources>
