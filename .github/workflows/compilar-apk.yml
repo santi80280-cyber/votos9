@@ -1,1 +1,30 @@
-
+name: Compilar V9
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.7'
+      - run: gradle assembleDebug --no-daemon --stacktrace
+      - uses: actions/upload-artifact@v4
+        with:
+          name: SenalesVOTOS-V9
+          path: app/build/outputs/apk/debug/app-debug.apk
+      - name: Publicar APK
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cp app/build/outputs/apk/debug/app-debug.apk SenalesVOTOS-V9.apk
+          gh release create "v9-${GITHUB_RUN_NUMBER}" SenalesVOTOS-V9.apk --title "V9 build ${GITHUB_RUN_NUMBER}" --prerelease
