@@ -1,0 +1,88 @@
+BACKTEST WALK-FORWARD · 61987 precios (34 h) · pago 90 % (equilibrio 52,6 %) · latencia 1,5–2,1 s · 3 % lecturas perdidas
+Tramos: aprendizaje 50 % (no cuenta) · validación 25 % · prueba 25 %. Memoria desde cero en ambos motores.
+
+━━ Velas 10 s · vencimiento 30 s
+V6.6 (estricto 70 %/20) · validación: 86 ops, 46 ganadas = 53.5 % (IC95 43.0–63.7) · +1.4 u (+0.016 u/op) · caída máx 5.9 u · 0 empates
+V6.6 (estricto 70 %/20) · prueba:     144 ops, 69 ganadas = 47.9 % (IC95 39.9–56.0) · -12.9 u (-0.090 u/op) · caída máx 19.8 u · 0 empates
+V7  (campeón + riesgo) · aprendizaje: 37 ops, 22 ganadas = 59.5 % (IC95 43.5–73.7) · +4.8 u (+0.130 u/op) · caída máx 5.2 u · 0 empates
+V7  (campeón + riesgo) · validación: 36 ops, 17 ganadas = 47.2 % (IC95 32.0–63.0) · -3.7 u (-0.103 u/op) · caída máx 6.3 u · 0 empates
+V7  (campeón + riesgo) · prueba:     7 ops, 2 ganadas = 28.6 % (IC95 8.2–64.1) · -3.2 u (-0.457 u/op) · caída máx 3.2 u · 0 empates
+   simulado 🏆 Memoria bayesiana de estrategias: 88/164 = 53.7 %, +0.020 u/op
+   simulado Modelo logístico de indicadores: 132/247 = 53.4 %, +0.015 u/op
+   calibración bayes: 244 resultados · Brier 0.2532 · log loss 0.6997 · ECE 5.4 puntos
+   logístico 30 s: 3939 etiquetas · acierto prequencial 52.6 % · Brier 0.2497
+   pérdidas analizadas: Cambio de régimen 53 · Falsa ruptura 42 · Vencimiento largo 34 · Entrada real distinta 29 · Sin causa clara 26 · Ruido 26 · Entrada tardía 16 · Vencimiento corto 10 · Estrategia floja en ese régimen 7 (de 114 pérdidas)
+   bloqueos: 🛡 El régimen acaba de cambiar: espero # velas 1339 · 🛡 Pausa tras # pérdidas seguidas: # min 393 · 🛡 Protección de ganancia: llegó a # u y devolvió  284 · 🛡 Ya hay una operación abierta 250 · 🛡 Volatilidad extrema: fuera del mercado 26
+   riesgo (último día): Hoy: 0 ops · 0 ganadas · +0.00 u (máx −8 u, 40 ops)
+
+━━ Velas 10 s · vencimiento 60 s
+V6.6 (estricto 70 %/20) · validación: 109 ops, 61 ganadas = 56.0 % (IC95 46.6–64.9) · +6.9 u (+0.063 u/op) · caída máx 9.9 u · 0 empates
+V6.6 (estricto 70 %/20) · prueba:     102 ops, 44 ganadas = 43.1 % (IC95 33.9–52.8) · -18.4 u (-0.180 u/op) · caída máx 22.4 u · 1 empates
+V7  (campeón + riesgo) · aprendizaje: 19 ops, 8 ganadas = 42.1 % (IC95 23.1–63.7) · -3.8 u (-0.200 u/op) · caída máx 4.7 u · 0 empates
+V7  (campeón + riesgo) · validación: 2 ops, 0 ganadas = 0.0 % (IC95 0.0–65.8) · -2.0 u (-1.000 u/op) · caída máx 2.0 u · 0 empates
+V7  (campeón + riesgo) · prueba:     0 ops
+   simulado 🏆 Memoria bayesiana de estrategias: 19/40 = 47.5 %, -0.098 u/op
+   simulado Modelo logístico de indicadores: 156/301 = 51.8 %, -0.015 u/op
+   calibración bayes: 61 resultados · Brier 0.2718 · log loss 0.7375 · ECE 14.1 puntos
+   logístico 60 s: 1971 etiquetas · acierto prequencial 53.8 % · Brier 0.2484
+   pérdidas analizadas: Cambio de régimen 21 · Vencimiento largo 15 · Entrada real distinta 10 · Sin causa clara 10 · Ruido 10 · Falsa ruptura 5 · Vencimiento corto 3 · Estrategia floja en ese régimen 2 (de 34 pérdidas)
+   bloqueos: 🛡 El régimen acaba de cambiar: espero # velas 1448 · 🛡 Pausa tras # pérdidas seguidas: # min 141 · 🛡 Ya hay una operación abierta 126 · 🛡 Volatilidad extrema: fuera del mercado 27
+   riesgo (último día): Hoy: 0 ops · 0 ganadas · +0.00 u (máx −8 u, 40 ops)
+
+━━ Velas 15 s · vencimiento 60 s
+V6.6 (estricto 70 %/20) · validación: 56 ops, 30 ganadas = 53.6 % (IC95 40.7–66.0) · +1.0 u (+0.018 u/op) · caída máx 7.4 u · 0 empates
+V6.6 (estricto 70 %/20) · prueba:     56 ops, 28 ganadas = 50.0 % (IC95 37.3–62.7) · -2.8 u (-0.050 u/op) · caída máx 9.9 u · 0 empates
+V7  (campeón + riesgo) · aprendizaje: 2 ops, 0 ganadas = 0.0 % (IC95 0.0–65.8) · -2.0 u (-1.000 u/op) · caída máx 2.0 u · 0 empates
+V7  (campeón + riesgo) · validación: 1 ops, 0 ganadas = 0.0 % (IC95 0.0–79.3) · -1.0 u (-1.000 u/op) · caída máx 1.0 u · 0 empates
+V7  (campeón + riesgo) · prueba:     17 ops, 10 ganadas = 58.8 % (IC95 36.0–78.4) · +2.0 u (+0.118 u/op) · caída máx 3.0 u · 0 empates
+   simulado 🏆 Memoria bayesiana de estrategias: 14/28 = 50.0 %, -0.050 u/op
+   simulado Modelo logístico de indicadores: 82/163 = 50.3 %, -0.044 u/op
+   calibración bayes: 48 resultados · Brier 0.2596 · log loss 0.7127 · ECE 7.9 puntos
+   logístico 60 s: 1949 etiquetas · acierto prequencial 53.2 % · Brier 0.2491
+   pérdidas analizadas: Ruido 13 · Entrada real distinta 8 · Vencimiento largo 8 · Cambio de régimen 7 · Falsa ruptura 7 · Vencimiento corto 4 · Sin causa clara 4 · Estrategia floja en ese régimen 3 · Entrada tardía 2 (de 24 pérdidas)
+   bloqueos: 🛡 El régimen acaba de cambiar: espero # velas 646 · 🛡 Pausa tras # pérdidas seguidas: # min 89 · 🛡 Ya hay una operación abierta 80 · 🛡 Volatilidad extrema: fuera del mercado 20
+   riesgo (último día): Hoy: 9 ops · 4 ganadas · -1.40 u (máx −8 u, 40 ops)
+
+━━ Velas 10 s · vencimiento 120 s
+V6.6 (estricto 70 %/20) · validación: 96 ops, 57 ganadas = 59.4 % (IC95 49.4–68.7) · +12.3 u (+0.128 u/op) · caída máx 4.8 u · 0 empates
+V6.6 (estricto 70 %/20) · prueba:     103 ops, 55 ganadas = 53.4 % (IC95 43.8–62.7) · +1.5 u (+0.015 u/op) · caída máx 12.3 u · 1 empates
+V7  (campeón + riesgo) · aprendizaje: 21 ops, 12 ganadas = 57.1 % (IC95 36.5–75.5) · +1.8 u (+0.086 u/op) · caída máx 2.2 u · 0 empates
+V7  (campeón + riesgo) · validación: 83 ops, 48 ganadas = 57.8 % (IC95 47.1–67.9) · +8.2 u (+0.099 u/op) · caída máx 5.1 u · 0 empates
+V7  (campeón + riesgo) · prueba:     26 ops, 14 ganadas = 53.8 % (IC95 35.5–71.2) · +0.6 u (+0.023 u/op) · caída máx 7.0 u · 1 empates
+   simulado 🏆 Memoria bayesiana de estrategias: 130/224 = 58.0 %, +0.103 u/op
+   simulado Modelo logístico de indicadores: 138/264 = 52.3 %, -0.007 u/op
+   calibración bayes: 354 resultados · Brier 0.2468 · log loss 0.6869 · ECE 5.2 puntos
+   logístico 120 s: 985 etiquetas · acierto prequencial 54.7 % · Brier 0.2464
+   pérdidas analizadas: Cambio de régimen 76 · Falsa ruptura 67 · Vencimiento largo 47 · Entrada real distinta 46 · Ruido 41 · Sin causa clara 38 · Entrada tardía 16 · Vencimiento corto 12 · Estrategia floja en ese régimen 1 (de 150 pérdidas)
+   bloqueos: 🛡 Límite de # operaciones del día 1669 · 🛡 Ya hay una operación abierta 1620 · 🛡 El régimen acaba de cambiar: espero # velas 956 · 🛡 Pausa tras # pérdidas seguidas: # min 340 · 🛡 Volatilidad extrema: fuera del mercado 26
+   riesgo (último día): Hoy: 7 ops · 3 ganadas · -0.30 u (máx −8 u, 40 ops)
+
+━━ Velas 15 s · vencimiento 120 s
+V6.6 (estricto 70 %/20) · validación: 93 ops, 47 ganadas = 50.5 % (IC95 40.6–60.5) · -3.7 u (-0.040 u/op) · caída máx 9.1 u · 0 empates
+V6.6 (estricto 70 %/20) · prueba:     77 ops, 43 ganadas = 55.8 % (IC95 44.7–66.4) · +4.7 u (+0.061 u/op) · caída máx 5.1 u · 1 empates
+V7  (campeón + riesgo) · aprendizaje: 6 ops, 2 ganadas = 33.3 % (IC95 9.7–70.0) · -2.2 u (-0.367 u/op) · caída máx 3.0 u · 0 empates
+V7  (campeón + riesgo) · validación: 7 ops, 3 ganadas = 42.9 % (IC95 15.8–75.0) · -1.3 u (-0.186 u/op) · caída máx 3.1 u · 0 empates
+V7  (campeón + riesgo) · prueba:     23 ops, 13 ganadas = 56.5 % (IC95 36.8–74.4) · +1.7 u (+0.074 u/op) · caída máx 2.1 u · 1 empates
+   simulado 🏆 Memoria bayesiana de estrategias: 34/59 = 57.6 %, +0.095 u/op
+   simulado Modelo logístico de indicadores: 219/414 = 52.9 %, +0.005 u/op
+   calibración bayes: 95 resultados · Brier 0.2546 · log loss 0.7036 · ECE 12.0 puntos
+   logístico 120 s: 976 etiquetas · acierto prequencial 54.3 % · Brier 0.2471
+   pérdidas analizadas: Cambio de régimen 26 · Entrada real distinta 15 · Vencimiento largo 15 · Sin causa clara 11 · Ruido 8 · Falsa ruptura 6 · Estrategia floja en ese régimen 3 · Entrada tardía 3 · Vencimiento corto 1 (de 42 pérdidas)
+   bloqueos: 🛡 El régimen acaba de cambiar: espero # velas 549 · 🛡 Ya hay una operación abierta 305 · 🛡 Volatilidad extrema: fuera del mercado 19 · 🛡 Pausa tras # pérdidas seguidas: # min 19
+   riesgo (último día): Hoy: 6 ops · 1 ganadas · -2.10 u (máx −8 u, 40 ops)
+
+━━ Velas 5 s · vencimiento 30 s
+V6.6 (estricto 70 %/20) · validación: 100 ops, 48 ganadas = 48.0 % (IC95 38.5–57.7) · -8.8 u (-0.088 u/op) · caída máx 14.0 u · 0 empates
+V6.6 (estricto 70 %/20) · prueba:     104 ops, 43 ganadas = 41.3 % (IC95 32.4–51.0) · -22.3 u (-0.214 u/op) · caída máx 23.0 u · 0 empates
+V7  (campeón + riesgo) · aprendizaje: 4 ops, 2 ganadas = 50.0 % (IC95 15.0–85.0) · -0.2 u (-0.050 u/op) · caída máx 1.0 u · 0 empates
+V7  (campeón + riesgo) · validación: 1 ops, 0 ganadas = 0.0 % (IC95 0.0–79.3) · -1.0 u (-1.000 u/op) · caída máx 1.0 u · 0 empates
+V7  (campeón + riesgo) · prueba:     1 ops, 1 ganadas = 100.0 % (IC95 20.7–100.0) · +0.9 u (+0.900 u/op) · caída máx 0.0 u · 0 empates
+   simulado 🏆 Memoria bayesiana de estrategias: 3/10 = 30.0 %, -0.430 u/op
+   simulado Modelo logístico de indicadores: 91/188 = 48.4 %, -0.080 u/op
+   calibración bayes: 16 resultados · Brier 0.2859 · log loss 0.7662 · ECE 31.9 puntos
+   logístico 30 s: 3985 etiquetas · acierto prequencial 52.8 % · Brier 0.2492
+   pérdidas analizadas: Sin causa clara 5 · Cambio de régimen 3 · Falsa ruptura 3 · Ruido 3 · Entrada real distinta 2 · Vencimiento largo 2 (de 10 pérdidas)
+   bloqueos: 🛡 El régimen acaba de cambiar: espero # velas 4607 · 🛡 Volatilidad extrema: fuera del mercado 82 · 🛡 Ya hay una operación abierta 35
+   riesgo (último día): Hoy: 0 ops · 0 ganadas · +0.00 u (máx −8 u, 40 ops)
+
+Tiempo del motor V7 por precio (JVM de prueba, no el celular): P50 7 µs · P95 32 µs · P99 71 µs · máx 14426 µs

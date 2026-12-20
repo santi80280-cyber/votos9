@@ -1,0 +1,12 @@
+# V7 · nunca subir firmas ni contraseñas
+keystore.properties
+*.jks
+*.keystore
+*.p12
+lineage*.bin
+firma/
+app/firma/
+local.properties
+.gradle/
+build/
+app/build/
